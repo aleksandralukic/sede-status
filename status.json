@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:28:57.321592+00:00",
+  "generated_at": "2026-12-26T13:04:34.143099+00:00",
   "results": [
     {
       "id": "pag-home",
@@ -58,8 +58,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://clave.gob.es/clave",
-      "elapsed_ms": 72,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1335,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -99,8 +99,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.citapreviadnie.es/citaPreviaDni/Inicio.action",
-      "elapsed_ms": 1196,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1174,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -122,8 +122,8 @@
       "http": 200,
       "detail": "now redirects to https://mptmd.sede.gob.es/",
       "final_url": "https://mptmd.sede.gob.es/",
-      "elapsed_ms": 1526,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1375,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -163,8 +163,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.agenciatributaria.gob.es/",
-      "elapsed_ms": 1354,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1133,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -186,8 +186,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Inicio",
-      "elapsed_ms": 1541,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1473,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -249,8 +249,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.sepe.gob.es/portalSede",
-      "elapsed_ms": 773,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 690,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -812,12 +812,12 @@
         "salud"
       ],
       "criticality": "high",
-      "status": "ERROR",
-      "http": 0,
-      "detail": "ConnectTimeout",
-      "final_url": "https://www.saludinforma.es/",
-      "elapsed_ms": 25169,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "status": "OK",
+      "http": 200,
+      "detail": "",
+      "final_url": "https://www.saludinforma.es/portalsi/web/salud/inicio",
+      "elapsed_ms": 2189,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
@@ -856,8 +856,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/",
-      "elapsed_ms": 2532,
-      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "elapsed_ms": 1137,
+      "checked_at": "2026-12-26T13:04:34.143099+00:00",
       "alert": false
     },
     {
