@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:54:13.407702+00:00",
+  "generated_at": "2026-12-26T10:28:57.321592+00:00",
   "results": [
     {
       "id": "pag-home",
@@ -17,8 +17,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://administracion.gob.es/",
-      "elapsed_ms": 970,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 957,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -36,8 +36,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.administracion.gob.es/",
-      "elapsed_ms": 184,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 79,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -58,8 +58,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://clave.gob.es/clave",
-      "elapsed_ms": 1443,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 72,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -77,8 +77,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.sede.fnmt.gob.es/",
-      "elapsed_ms": 337,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 876,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -99,8 +99,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.citapreviadnie.es/citaPreviaDni/Inicio.action",
-      "elapsed_ms": 1026,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 1196,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -122,8 +122,8 @@
       "http": 200,
       "detail": "now redirects to https://mptmd.sede.gob.es/",
       "final_url": "https://mptmd.sede.gob.es/",
-      "elapsed_ms": 1362,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 1526,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -142,8 +142,8 @@
       "http": 403,
       "detail": "http 403, likely WAF",
       "final_url": "https://www.inclusion.gob.es/web/migraciones/inicio",
-      "elapsed_ms": 71,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 312,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -163,8 +163,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.agenciatributaria.gob.es/",
-      "elapsed_ms": 1331,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 1354,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -186,8 +186,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Inicio",
-      "elapsed_ms": 766,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 1541,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -207,8 +207,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
-      "elapsed_ms": 219,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 612,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -227,8 +227,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.sepe.es/HomeSepe",
-      "elapsed_ms": 843,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1041,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -249,8 +249,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.sepe.gob.es/portalSede",
-      "elapsed_ms": 651,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 773,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -268,8 +268,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.mites.gob.es/",
-      "elapsed_ms": 956,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1115,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -287,8 +287,8 @@
       "http": 0,
       "detail": "ConnectTimeout",
       "final_url": "https://sede.dgt.gob.es/",
-      "elapsed_ms": 25073,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25050,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": true
     },
     {
@@ -307,9 +307,9 @@
       "http": 0,
       "detail": "ConnectTimeout",
       "final_url": "https://www.sedecatastro.gob.es/",
-      "elapsed_ms": 25076,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
-      "alert": false
+      "elapsed_ms": 25035,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
+      "alert": true
     },
     {
       "id": "mjusticia-sede",
@@ -328,8 +328,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://sede.mjusticia.gob.es/",
-      "elapsed_ms": 741,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 853,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -349,8 +349,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.mjusticia.gob.es/es/ciudadania/victimas",
-      "elapsed_ms": 1433,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 849,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -364,12 +364,12 @@
         "justicia"
       ],
       "criticality": "low",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
-      "final_url": "https://www.poderjudicial.es/cgpj/",
-      "elapsed_ms": 1121,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
+      "final_url": "https://www.poderjudicial.es/",
+      "elapsed_ms": 25163,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -388,8 +388,8 @@
       "http": 0,
       "detail": "SSLError (curl exit 60)",
       "final_url": "https://www.abogacia.es/servicios-abogacia/justicia-gratuita/",
-      "elapsed_ms": 1286,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1074,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": true
     },
     {
@@ -403,12 +403,12 @@
         "educacion"
       ],
       "criticality": "medium",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://sede.educacion.gob.es/portada.html",
-      "elapsed_ms": 704,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25036,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -423,12 +423,12 @@
         "prestaciones"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
-      "final_url": "https://www.becaseducacion.gob.es/portada.html",
-      "elapsed_ms": 1009,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
+      "final_url": "https://www.becaseducacion.gob.es/",
+      "elapsed_ms": 25050,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -446,8 +446,8 @@
       "http": 200,
       "detail": "now redirects to https://www.sanidad.gob.es/home.htm",
       "final_url": "https://www.sanidad.gob.es/home.htm",
-      "elapsed_ms": 822,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 845,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -465,8 +465,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.dsca.gob.es/es",
-      "elapsed_ms": 5131,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 2858,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -484,8 +484,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.aepd.es/",
-      "elapsed_ms": 129,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 111,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -503,8 +503,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.defensordelpueblo.es/",
-      "elapsed_ms": 941,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 2568,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -522,8 +522,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.ine.es/",
-      "elapsed_ms": 931,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1029,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -537,12 +537,12 @@
         "meta-directorio"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.boe.es/",
-      "elapsed_ms": 973,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25027,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -557,12 +557,12 @@
       ],
       "criticality": "high",
       "notes": "Phase 2 input.",
-      "status": "OK",
+      "status": "SOFT_404",
       "http": 200,
-      "detail": "",
-      "final_url": "https://datos.gob.es/es/",
-      "elapsed_ms": 966,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "detail": "body 212b vs baseline 145026b",
+      "final_url": "https://datos.gob.es/",
+      "elapsed_ms": 482,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -581,8 +581,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://administracionelectronica.gob.es/",
-      "elapsed_ms": 1155,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1116,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -601,8 +601,8 @@
       "http": 200,
       "detail": "now redirects to https://administracion.gob.es/espanaadmon/sia",
       "final_url": "https://administracion.gob.es/espanaadmon/sia",
-      "elapsed_ms": 1355,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1308,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -620,8 +620,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.igualdad.gob.es/",
-      "elapsed_ms": 728,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 794,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -640,8 +640,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://violenciagenero.igualdad.gob.es/",
-      "elapsed_ms": 3985,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 4216,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -659,8 +659,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.inmujeres.gob.es/",
-      "elapsed_ms": 813,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 868,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -679,8 +679,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://muface.es/",
-      "elapsed_ms": 687,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1727,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -694,12 +694,12 @@
         "meta-directorio"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.aragon.es/",
-      "elapsed_ms": 1357,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25187,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -713,12 +713,12 @@
         "meta-directorio"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.aragon.es/tramites",
-      "elapsed_ms": 1588,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25026,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -732,12 +732,12 @@
         "violencia-genero"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.aragon.es/gobierno/iam",
-      "elapsed_ms": 1315,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25026,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -752,12 +752,12 @@
       ],
       "criticality": "high",
       "notes": "The '/-/' slug pattern on aragon.es is very rot-prone.",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.aragon.es/-/servicios-y-asesorias-instituto-aragones-de-la-mujer",
-      "elapsed_ms": 1483,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25023,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -772,12 +772,12 @@
         "familia-menores"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
-      "final_url": "https://www.aragon.es/gobierno/iass",
-      "elapsed_ms": 1140,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
+      "final_url": "https://www.aragon.es/organismos/departamento-de-bienestar-social-y-familia/instituto-aragones-de-servicios-sociales",
+      "elapsed_ms": 25026,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -791,12 +791,12 @@
         "empleo"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://inaem.aragon.es/",
-      "elapsed_ms": 2287,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25210,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -812,12 +812,12 @@
         "salud"
       ],
       "criticality": "high",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
-      "final_url": "https://www.saludinforma.es/portalsi/web/salud/inicio",
-      "elapsed_ms": 21782,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
+      "final_url": "https://www.saludinforma.es/",
+      "elapsed_ms": 25169,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -831,12 +831,12 @@
         "meta-directorio"
       ],
       "criticality": "medium",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.boa.aragon.es/",
-      "elapsed_ms": 1356,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25167,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -856,8 +856,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/",
-      "elapsed_ms": 2473,
-      "checked_at": "2026-12-26T05:54:13.407702+00:00",
+      "elapsed_ms": 2532,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -876,8 +876,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/portal/servicios-sociales/",
-      "elapsed_ms": 1045,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1759,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -897,8 +897,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/servicio/tramite/3317",
-      "elapsed_ms": 1125,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1217,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -916,8 +916,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://dones.gencat.cat/ca/inici",
-      "elapsed_ms": 1620,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1296,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -935,8 +935,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.emakunde.euskadi.eus/hasiera/",
-      "elapsed_ms": 1062,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1262,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -954,8 +954,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.comunidad.madrid/",
-      "elapsed_ms": 317,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 88,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -973,8 +973,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.juntadeandalucia.es/",
-      "elapsed_ms": 1536,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1487,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -992,8 +992,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www2.cruzroja.es/",
-      "elapsed_ms": 2751,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 2245,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1012,8 +1012,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.caritas.es/",
-      "elapsed_ms": 3479,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1765,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1032,8 +1032,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.cear.es/",
-      "elapsed_ms": 108,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 69,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1052,8 +1052,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.accem.es/",
-      "elapsed_ms": 624,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 541,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1072,8 +1072,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.anar.org/",
-      "elapsed_ms": 174,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 2224,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1091,8 +1091,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://telefonodelaesperanza.org/",
-      "elapsed_ms": 675,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 717,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1111,8 +1111,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.gitanos.org/",
-      "elapsed_ms": 1008,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1044,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1131,8 +1131,8 @@
       "http": 0,
       "detail": "ConnectTimeout",
       "final_url": "https://congde.org/",
-      "elapsed_ms": 25554,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25427,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": true
     },
     {
@@ -1147,12 +1147,12 @@
       ],
       "criticality": "medium",
       "notes": "Member directory - scaling input.",
-      "status": "OK",
-      "http": 200,
-      "detail": "",
+      "status": "ERROR",
+      "http": 0,
+      "detail": "ConnectTimeout",
       "final_url": "https://www.plataformaong.org/",
-      "elapsed_ms": 905,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 25247,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1168,12 +1168,12 @@
       ],
       "criticality": "high",
       "notes": "Added 2026-09-02 by request; redirects to web.zaragozadinamica.es.",
-      "status": "OK",
+      "status": "SOFT_404",
       "http": 200,
-      "detail": "",
-      "final_url": "https://web.zaragozadinamica.es",
-      "elapsed_ms": 4587,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "detail": "body 12089b vs baseline 100190b",
+      "final_url": "https://www.zaragozadinamica.es/",
+      "elapsed_ms": 1253,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1192,8 +1192,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragozavivienda.es/",
-      "elapsed_ms": 868,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 937,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1213,8 +1213,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/portal/juventud/",
-      "elapsed_ms": 1265,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1158,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1233,8 +1233,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/servicio/equipamiento/27707",
-      "elapsed_ms": 1024,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1252,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     },
     {
@@ -1253,8 +1253,8 @@
       "http": 200,
       "detail": "",
       "final_url": "https://www.zaragoza.es/sede/portal/movilidad/",
-      "elapsed_ms": 1077,
-      "checked_at": "2026-12-25T10:56:59.201108+00:00",
+      "elapsed_ms": 1049,
+      "checked_at": "2026-12-26T10:28:57.321592+00:00",
       "alert": false
     }
   ]
